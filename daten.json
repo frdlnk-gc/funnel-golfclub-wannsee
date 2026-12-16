@@ -1,0 +1,157 @@
+{
+ "firma": "Golf- und Land-Club Berlin-Wannsee e.V.",
+ "firma_genitiv": "des Golf- und Land-Clubs Berlin-Wannsee",
+ "stelle": "Baumpfleger / Baumkletterer / Forstwirt (m/w/d)",
+ "ort": "Berlin-Wannsee",
+ "plz": "14109",
+ "branche": "galabau",
+ "stelle_id": 1580,
+ "farbe_primary": "#006038",
+ "farbe_secondary": "#F2BA2A",
+ "region_badge": "Berlin-Wannsee & Umgebung",
+ "benefit_top": "Eigene Hubarbeitsbühne & moderne Geräte",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Eigenverantwortliches Arbeiten mit modernen Geräten, z. B. eigene Hubarbeitsbühne",
+  "Unterkunft bei Bedarf möglich",
+  "Kostenübernahme für berufliche Zertifizierungen",
+  "Langfristige Perspektive und Weiterbildungsmöglichkeiten",
+  "Leistungsgerechte Vergütung und geregelte Arbeitszeiten",
+  "Attraktiver Arbeitsplatz in einzigartiger, naturnaher Umgebung",
+  "Strukturierte Abläufe und freundliches Arbeitsklima"
+ ],
+ "aufgaben": [
+  "Du pflegst den teils sehr alten Baumbestand auf der rund 60 Hektar großen Golfanlage fachgerecht",
+  "Du übernimmst Kronenpflege, Totholzentfernung und Lichtraumprofilschnitt",
+  "Du fällst Bäume und trägst sie ab, auch mit Seilklettertechnik (SKT)",
+  "Du kontrollierst Bäume und beurteilst ihre Verkehrssicherheit",
+  "Du pflanzt und entwickelst Gehölze und pflegst Hecken und Grünflächen",
+  "Du beseitigst Sturmschäden"
+ ],
+ "anforderung": "Du hast eine Ausbildung als Fachagrarwirt Baumpflege, Forstwirt, European Tree Worker, Gärtner (Baumpflege) oder eine vergleichbare Qualifikation und Erfahrung in Baumpflege und Baumkontrolle. Du bringst die SKT-A-Ausbildung mit (idealerweise SKT-B) sowie Qualifikationen für Höhenarbeiten und den Motorsägeneinsatz. Du arbeitest selbstständig, zuverlässig und gern im Team und hast den Führerschein Klasse B (idealerweise BE).",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Fachagrarwirt Baumpflege / European Tree Worker",
+   "icon": "🌳",
+   "qualifikationen": [
+    {
+     "label": "SKT-A und SKT-B",
+     "icon": "🧗"
+    },
+    {
+     "label": "Nur SKT-A",
+     "icon": "🪢"
+    },
+    {
+     "label": "Noch ohne SKT-Schein",
+     "icon": "🪓"
+    }
+   ]
+  },
+  {
+   "label": "Forstwirt",
+   "icon": "🌲",
+   "qualifikationen": [
+    {
+     "label": "SKT-A und SKT-B",
+     "icon": "🧗"
+    },
+    {
+     "label": "Nur SKT-A",
+     "icon": "🪢"
+    },
+    {
+     "label": "Noch ohne SKT-Schein",
+     "icon": "🪓"
+    }
+   ]
+  },
+  {
+   "label": "Gärtner (Baumpflege)",
+   "icon": "🌿",
+   "qualifikationen": [
+    {
+     "label": "SKT-A und SKT-B",
+     "icon": "🧗"
+    },
+    {
+     "label": "Nur SKT-A",
+     "icon": "🪢"
+    },
+    {
+     "label": "Noch ohne SKT-Schein",
+     "icon": "🪓"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚚"
+  },
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1895",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "60 ha",
+    "label": "Golfanlage"
+   },
+   {
+    "zahl": "40",
+    "label": "Mitarbeiter"
+   }
+  ],
+  "text": "Der Golf- und Land-Club Berlin-Wannsee ist einer der traditionsreichsten Golfclubs Deutschlands. Auf der rund 60 Hektar großen Anlage prägt ein teils sehr alter Baumbestand den besonderen Charakter des Platzes. Der Club verbindet sportliche Exzellenz mit einem echten Engagement für Natur und Nachhaltigkeit."
+ },
+ "kunde_tab": "149 Golfclub Wannsee",
+ "quelle": "https://golfclub-wannsee.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-baeume-gegenlicht.jpg",
+ "bilder": [
+  "img/f02-alte-baeume.jpg",
+  "img/f03-kiefern-bunker.jpg",
+  "img/f04-baumbestand-fairway.jpg",
+  "img/f05-teich-baeume.jpg",
+  "img/f06-baeume-bunker.jpg",
+  "img/f09-clubhaus.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Berlin-Wannsee (14109)"
+ },
+ "meta_geo": [
+  "Golfweg 22, 14109 Berlin"
+ ]
+}
