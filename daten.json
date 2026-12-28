@@ -28,7 +28,7 @@
   "Du pflanzt und entwickelst Gehölze und pflegst Hecken und Grünflächen",
   "Du beseitigst Sturmschäden"
  ],
- "anforderung": "Du hast eine Ausbildung als Fachagrarwirt Baumpflege, Forstwirt, European Tree Worker, Gärtner (Baumpflege) oder eine vergleichbare Qualifikation und Erfahrung in Baumpflege und Baumkontrolle. Du bringst die SKT-A-Ausbildung mit (idealerweise SKT-B) sowie Qualifikationen für Höhenarbeiten und den Motorsägeneinsatz. Du arbeitest selbstständig, zuverlässig und gern im Team und hast den Führerschein Klasse B (idealerweise BE).",
+ "anforderung": "Du hast eine Ausbildung als Fachagrarwirt Baumpflege, Forstwirt, European Tree Worker, Gärtner (Baumpflege) (m/w/d) oder eine vergleichbare Qualifikation und Erfahrung in Baumpflege und Baumkontrolle. Du bringst die SKT-A-Ausbildung mit (idealerweise SKT-B) sowie Qualifikationen für Höhenarbeiten und den Motorsägeneinsatz. Du arbeitest selbstständig, zuverlässig und gern im Team und hast den Führerschein Klasse B (idealerweise BE).",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
  "fachrichtungen": [
   {
@@ -47,7 +47,8 @@
      "label": "Noch ohne SKT-Schein",
      "icon": "🪓"
     }
-   ]
+   ],
+   "anzeige": "Fachagrarwirt Baumpflege / European Tree Worker (m/w/d)"
   },
   {
    "label": "Forstwirt",
@@ -65,7 +66,8 @@
      "label": "Noch ohne SKT-Schein",
      "icon": "🪓"
     }
-   ]
+   ],
+   "anzeige": "Forstwirt (m/w/d)"
   },
   {
    "label": "Gärtner (Baumpflege)",
@@ -83,7 +85,8 @@
      "label": "Noch ohne SKT-Schein",
      "icon": "🪓"
     }
-   ]
+   ],
+   "anzeige": "Gärtner (m/w/d) (Baumpflege)"
   },
   {
    "label": "Anderer Bereich",
@@ -130,7 +133,7 @@
    },
    {
     "zahl": "40",
-    "label": "Mitarbeiter"
+    "label": "Mitarbeitende"
    }
   ],
   "text": "Der Golf- und Land-Club Berlin-Wannsee ist einer der traditionsreichsten Golfclubs Deutschlands. Auf der rund 60 Hektar großen Anlage prägt ein teils sehr alter Baumbestand den besonderen Charakter des Platzes. Der Club verbindet sportliche Exzellenz mit einem echten Engagement für Natur und Nachhaltigkeit."
